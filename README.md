@@ -84,3 +84,7 @@ cargo build --release --target x86_64-pc-windows-gnu --bin glass-taskbar
 ## About the pictures
 
 The pictures in `screenshots` are mock-ups painted from the app's own layout code on a made-up desktop, not screenshots from a real PC. They show the shapes and looks the app makes; the real colours depend on your wallpaper and Windows version.
+
+## Download
+
+[**GlassTaskbar.exe**](downloads/GlassTaskbar.exe) (784K). Download it on Windows and run it. If SmartScreen warns you, choose More info, then Run anyway.
